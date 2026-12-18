@@ -1,0 +1,75 @@
+# Private & Sensitive Backups
+_private_pii_backup/
+_archive_inspection/
+*.7z
+*.bak
+
+# Environment & Credentials
+.env
+.env.local
+config.json
+
+# AI Assistant & IDE Internal Artifacts
+.gemini/
+
+# Release Bundles & Output Packages
+release/
+
+
+# Databases & Runtime Logs
+*.db
+*.db-wal
+*.db-shm
+*.log
+app.log
+test_*.db
+logs/
+
+# 1-Click Portable Execution (Приватный репозиторий: запуск в 1 клик без компилятора)
+!DocLogista.exe
+!doclogista.db
+
+# Binaries & Executables
+*.exe
+*.exe~
+server.exe
+!DocLogista.exe
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+build/
+/web/dist/
+!backend/internal/static/dist/
+!backend/internal/static/dist/**
+*.egg-info/
+
+# Audit files containing sensitive data
+SECRETS_AUDIT.md
+
+# Driver documents & Incoming scans (protect personal data)
+documents/*
+!documents/.gitkeep
+scans/*
+!scans/.gitkeep
+storage/*
+!storage/.gitkeep
+
+# Scratch experimental scripts & temporary assets
+scratch/
+Текущая временная/
+Шаблоны/
+
+# IDE & OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.sqlite
+backend/internal/static/dist/assets/
+node_modules/
